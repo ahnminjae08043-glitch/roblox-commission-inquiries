@@ -1,0 +1,90 @@
+name: Commission inquiry
+description: Ask for a quote for a Roblox Luau or web development task
+title: "[INQUIRY] "
+labels:
+  - inquiry
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your inquiry. **Submitting this form does not mean the job is accepted.** The owner will review it first and explicitly confirm the next step. Do not post passwords, private source code, personal information, or payment details.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options:
+        - Roblox Luau bug fix
+        - Roblox UI or gameplay feature
+        - DataStore, inventory, quest, or progression system
+        - Web page or dashboard
+        - MVP sprint
+        - Not sure yet
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current problem
+      description: Describe what is happening now. Public links only at this stage.
+      placeholder: What is broken or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Required result and acceptance criteria
+      description: State exactly what must work for you to accept delivery.
+      placeholder: The job is complete when...
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline and timezone
+      placeholder: 2026-07-23 18:00 KST
+    validations:
+      required: true
+  - type: dropdown
+    id: budget
+    attributes:
+      label: Budget range
+      options:
+        - KRW 80,000 quick fix
+        - KRW 150,000 feature build
+        - KRW 300,000 MVP sprint
+        - Need a custom quote
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Platform and environment
+      description: Include Roblox Studio, framework, browser, hosting, or other relevant versions.
+      placeholder: Roblox Studio + Luau, or Next.js on Cloudflare...
+    validations:
+      required: true
+  - type: textarea
+    id: public_links
+    attributes:
+      label: Public references
+      description: Optional public screenshots, videos, or documentation. Do not share private files or credentials.
+  - type: dropdown
+    id: ai_policy
+    attributes:
+      label: AI-assisted tools
+      options:
+        - Allowed with human review and testing
+        - Not allowed for this project
+        - Discuss before accepting
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand this is an inquiry only and no work, schedule, payment, or delivery is agreed until the owner explicitly accepts it.
+          required: true
+        - label: I have not included passwords, private source code, personal information, or payment details.
+          required: true
+
